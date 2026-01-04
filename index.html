@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZGRAYA | Головна</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a class="logo" href="#/" aria-label="ZGRAYA">
+                    <img src="logo/zgraya.svg" alt="ZGRAYA" class="site-logo">
+                </a>
+                <nav class="main-nav">
+                    <a href="#home" class="nav-link" data-nav="home" data-i18n="nav.home">Головна</a>
+                    <a href="#shop" class="nav-link" data-nav="shop" data-i18n="nav.shop">Магазин</a>
+                    <a href="#projects" class="nav-link" data-nav="projects" data-i18n="nav.projects">Проекти</a>
+                    <a href="#about" class="nav-link" data-nav="about" data-i18n="nav.about">Про нас</a>
+                    <a href="#cooperation" class="nav-link" data-nav="cooperation" data-i18n="nav.cooperation">Співпраця</a>
+                </nav>
+                <div class="header-actions">
+                    <div class="language-switcher">
+                        <button id="lang-ua" class="lang-btn active" data-lang="ua" data-i18n="language.ua">UA</button>
+                        <button id="lang-en" class="lang-btn" data-lang="en" data-i18n="language.en">EN</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home" aria-label="Hero">
+      <img class="hero__img" src="imgs/hero.png" alt="ZGRAYA">
+    </section>
+
+    <nav class="shop-categories">
+        <div class="container">
+            <a href="#shop" class="category-link" data-i18n="categories.all">переглянути все</a>
+            <a href="#shop" class="category-link" data-i18n="categories.furniture">меблі</a>
+            <a href="#shop" class="category-link" data-i18n="categories.lighting">освітлення</a>
+            <a href="#shop" class="category-link" data-i18n="categories.accessories">аксесуари</a>
+            <a href="#shop" class="category-link" data-i18n="categories.tables">столи</a>
+            <a href="#shop" class="category-link" data-i18n="categories.mirrors">дзеркала</a>
+            <a href="#shop" class="category-link" data-i18n="categories.decor">декор</a>
+        </div>
+    </nav>
+
+    <main id="app">
+        <section id="shop" aria-label="Shop">
+            <div class="container">
+                <div class="shop-product-grid" aria-hidden="true">
+                    <div class="shop-product-card shop-product-card--featured">
+                        <img class="shop-product-image" src="imgs/products/ramka-304.png" alt="РАМКА 304" loading="lazy" decoding="async">
+                        <div class="shop-product-name" data-i18n="product.ramka304">РАМКА 304</div>
+                    </div>
+                    <div class="shop-product-card shop-product-card--featured shop-product-card--tumba">
+                        <img class="shop-product-image shop-product-image--tumba" src="imgs/products/tumba-grid.png" alt="TUMBA GRID" loading="lazy" decoding="async">
+                        <div class="shop-product-name" data-i18n="product.tumbaGrid">TUMBA GRID</div>
+                    </div>
+                    <div class="shop-product-card"></div>
+                    <div class="shop-product-card"></div>
+                    <div class="shop-product-card"></div>
+                    <div class="shop-product-card"></div>
+                    <div class="shop-product-card"></div>
+                    <div class="shop-product-card"></div>
+                    <div class="shop-product-card"></div>
+                </div>
+            </div>
+        </section>
+        <section id="projects" aria-label="Projects">
+            <!-- Projects section reserved for future content -->
+        </section>
+        <section id="about" aria-label="About">
+            <div class="container">
+                <div class="about">
+                    <div class="about__media">
+                        <img class="about__img" src="imgs/about.jpg" alt="Про нас" loading="lazy" decoding="async">
+                    </div>
+                    <div class="about__content">
+                        <div class="about__heading"><strong data-i18n-html="about.heading">Засновано<br>Бурко Володимиром та Бондарь Ольгою<br>Одеса, 2025</strong></div>
+                        <div class="about__body">
+                            <p data-i18n="about.p1">Ми - майстер і дизайнер, об’єднані ідеєю створювати унікальні предмети з характером.</p>
+                            <p data-i18n-html="about.p2">ZGRAYA - це бренд меблів і предметів інтер’єру, в якому цінують форму, функцію та автентичність.
+Ми віримо, що предмет має відображати ідею, історію та силу матеріалу.</p>
+                            <p data-i18n="about.p3">Ми створюємо авторські вироби у колаборації з архітекторами та дизайнерами, а також реалізовуємо проєкти меблів та декору для приватних і комерційних просторів.</p>
+                            <p data-i18n="about.p4">Наш досвід в архітектурі, дизайні та виробництві дозволяє не тільки виготовляти якісні вироби, а й робити увесь процес співпраці комфортним, прозорим і творчим.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="cooperation" aria-label="Cooperation"></section>
+        <!-- SPA content will be injected here -->
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p data-i18n="copyright"></p>
+        </div>
+    </footer>
+
+    <!-- Templates -->
+    <template id="home-template">
+        <section class="hero">
+            <h1 data-i18n="home.heroTitle">Якісні металеві вироби</h1>
+            <p data-i18n="home.heroSubtitle">Широкий вибір продукції з металу для вашого дому та бізнесу</p>
+            <a href="#/catalog" class="btn btn-primary" data-i18n="home.viewCatalog">Перейти до каталогу</a>
+        </section>
+        
+        <section class="categories">
+            <h2 data-i18n="home.categories">Категорії</h2>
+            <div class="category-grid" id="categoriesList">
+                <!-- Categories will be populated by JavaScript -->
+            </div>
+        </section>
+    </template>
+
+    <template id="catalog-template">
+        <div class="catalog-header">
+            <h1 data-i18n="catalog.title">Каталог</h1>
+            <div class="catalog-controls">
+                <select id="categoryFilter">
+                    <option value="" data-i18n="allCategories">Всі категорії</option>
+                </select>
+                <select id="sortBy">
+                    <option value="name-asc" data-i18n="nameAsc">За назвою (А-Я)</option>
+                    <option value="name-desc" data-i18n="nameDesc">За назвою (Я-А)</option>
+                    <option value="price-asc" data-i18n="priceAsc">За зростанням ціни</option>
+                    <option value="price-desc" data-i18n="priceDesc">За спаданням ціни</option>
+                </select>
+            </div>
+        </div>
+        <div class="products-grid" id="productsList">
+            <!-- Products will be populated by JavaScript -->
+        </div>
+        <div class="pagination" id="pagination">
+            <!-- Pagination will be populated by JavaScript -->
+        </div>
+    </template>
+
+    <template id="product-template">
+        <div class="product-detail">
+            <div class="product-gallery">
+                <!-- Product images will be populated by JavaScript -->
+            </div>
+            <div class="product-info">
+                <h1 id="productTitle"></h1>
+                <div class="product-meta">
+                    <span class="product-sku" id="productSku"></span>
+                    <span class="product-stock" id="productStock"></span>
+                </div>
+                <div class="product-price" id="productPrice"></div>
+                <div class="product-description" id="productDescription"></div>
+                <div class="product-actions">
+                    <div class="quantity-selector">
+                        <button class="quantity-btn" id="decreaseQty">-</button>
+                        <input type="number" id="productQty" value="1" min="1">
+                        <button class="quantity-btn" id="increaseQty">+</button>
+                    </div>
+                    <button class="btn btn-primary" id="addToCart" data-i18n="addToCart">Додати в кошик</button>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <template id="cart-template">
+        <h1 data-i18n="shoppingCart">Кошик</h1>
+        <div class="cart-container">
+            <div class="cart-items" id="cartItems">
+                <!-- Cart items will be populated by JavaScript -->
+                <p class="empty-cart" data-i18n="emptyCart">Ваш кошик порожній</p>
+            </div>
+            <div class="cart-summary">
+                <h3 data-i18n="orderSummary">Підсумок замовлення</h3>
+                <div class="summary-row">
+                    <span data-i18n="subtotal">Проміжний підсумок:</span>
+                    <span id="cartSubtotal">0 ₴</span>
+                </div>
+                <button class="btn btn-primary btn-block" id="checkoutBtn" data-i18n="proceedToCheckout">Оформити замовлення</button>
+            </div>
+        </div>
+    </template>
+
+    <template id="search-template">
+        <div class="search-container">
+            <h1 data-i18n="searchResults">Результати пошуку</h1>
+            <div class="search-history">
+                <h3 data-i18n="recentSearches">Нещодавні пошуки:</h3>
+                <div class="search-tags" id="searchHistory">
+                    <!-- Search history will be populated by JavaScript -->
+                </div>
+            </div>
+            <div class="search-results" id="searchResults">
+                <!-- Search results will be populated by JavaScript -->
+            </div>
+        </div>
+    </template>
+
+    <script src="./js/store.js"></script>
+    <script src="./js/i18n.js"></script>
+    <script src="./js/data.js"></script>
+    <script src="./js/ui.js"></script>
+    <script src="./js/router.js"></script>
+    <script src="./js/app.js"></script>
+    <div id="zgraya-circle" class="zgraya-circle" aria-hidden="true">Z</div>
+    <script src="./js/widgets/circle.js"></script>
+</body>
+</html>
